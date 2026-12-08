@@ -1,0 +1,10 @@
+# 로컬 작업 문서·메모 (GitHub에 업로드하지 않음)
+/_local/
+
+# 로컬 백업 (GitHub에 업로드하지 않음)
+/backups/
+
+# 개인 환경 설정·비밀 값
+.env
+.env.*
+!.env.example
