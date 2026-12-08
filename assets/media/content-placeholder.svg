@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" fill="none">
+  <rect width="960" height="640" fill="#e2e8f0"/>
+  <rect x="40" y="40" width="880" height="560" rx="20" fill="#f8fafc" stroke="#cbd5e1"/>
+  <path d="M220 420L360 260L470 350L620 190L760 330" stroke="#1654b8" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="620" cy="190" r="26" fill="#1654b8"/>
+  <text x="70" y="580" fill="#334155" font-size="30" font-family="Arial, sans-serif">Equipment / Process Placeholder</text>
+</svg>
